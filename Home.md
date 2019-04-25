@@ -1,4 +1,4 @@
-Welcome to OPN 
+**Welcome to OPN **
 
 OPN is an Open Notice (OPN) Network to enable notice and signalling for people so they can see and understand privacy and surveillance.  We believe if people can see privacy, then they would be able to protect and control their own personal information. 
 
